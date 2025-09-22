@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Jharkhand — Where Nature Meets Heritage</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+           <div class="logo">
+                <div class="logo-icon">
+                    <img src="https://i.postimg.cc/13tRcf7g/logo.jpg" alt="Tourism in Jharkhand Logo" style="width: 60px; height: 60px; border-radius: 100%;">
+                </div>
+                <h1>Discover Jharkhand</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#nature">Nature</a></li>
+                    <li><a href="#culture">Culture</a></li>
+                    <li><a href="#attractions">Attractions</a></li>
+                    <li><a href="#vision">Our Vision</a></li>
+                    <li><a href="#feedbackform">Feedback</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="chatbot-btn" onclick="openChatbot()">
+                <i class="fas fa-robot"></i>
+                Ask Jharkhand Bot
+            </button>
+        </div>
+    </header>
+
+    <div class="chatbot-modal" id="chatbotModal">
+        <div class="chatbot-container">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <i class="fas fa-robot"></i>
+                    <div>
+                        <h3>Jharkhand Tourism Assistant</h3>
+                        <small>Ask me anything about Jharkhand!</small>
+                    </div>
+                </div>
+                <button class="chatbot-close" onclick="closeChatbot()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-messages" id="chatMessages">
+                <div class="message bot">
+                    <div class="bot-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-bubble">
+                        🙏 Namaste! Welcome to Jharkhand Tourism! I'm your virtual guide. I can help you with:
+                        <br><br>
+                        🏞️ Tourist destinations<br>
+                        🎭 Cultural information<br>
+                        🗺️ Travel planning<br>
+                        🍴 Local cuisine<br>
+                        🚗 Transportation<br>
+                        <br>
+                        What would you like to know about Jharkhand?
+                    </div>
+                </div>
+            </div>
+            
+            <div class="typing-indicator" id="typingIndicator">
+                <div class="bot-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            
+            <div class="chatbot-input">
+                <input type="text" id="userInput" placeholder="Type your message..." onkeypress="handleKeyPress(event)">
+                <button class="send-btn" onclick="sendMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+<div class="video-modal" id="videoModal">
+    <div class="video-container">
+        <button class="video-close" onclick="closeVideo()">
+            <i class="fas fa-times"></i>
+        </button>
+        <iframe class="video-iframe" id="videoFrame" src="" allowfullscreen></iframe>
+    </div>
+</div>
+<section class="hero">
+        <div class="hero-content">
+            <h2>Where Nature Meets Heritage</h2>
+            <p>Explore the vibrant culture, rich tribal heritage, and pristine natural beauty of Jharkhand</p>
+            <a href="#attractions" class="btn">Explore Destinations</a>
+        </div>
+    </section>
+<section id="nature" class="nature">
+    <div class="container">
+        <div class="section-title">
+            <h2>Ecotourism & Natural Beauty</h2>
+            <p>Explore the untouched natural beauty of Jharkhand's forests, waterfalls, and wildlife sanctuaries</p>
+        </div>
+
+        <div class="card-grid">
+            <div class="card animate">
+                <div class="card-img" onclick="openVideo('https://jumpshare.com/s/ahFrU6FQwER95m10Sszs')">
+                    <img src="https://i.postimg.cc/kGZGg509/j1.jpg" alt="Dense Sal forests of Netarhat with sunlight filtering through the canopy">
+                    <div class="video-overlay">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>Netarhat Forests</h3>
+                    <p>Explore the dense Sal forests of Netarhat, often called the 'Queen of Chotanagpur', with its rich biodiversity and breathtaking views.</p>
+                    <a href="https://en.wikipedia.org/wiki/Netarhat" class="btn" target="_blank">Learn More</a>
+                </div>
+            </div>
+
+            <div class="card animate">
+                <div class="card-img" onclick="openVideo('https://jumpshare.com/s/YfO0v40My57RqNTuxJgR')">
+                    <img src="https://i.postimg.cc/ZR55P3Z4/j2.jpg" alt="Majestic Hundru Waterfall cascading down rocky cliffs surrounded by lush greenery">
+                    <div class="video-overlay">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>Hundru Falls</h3>
+                    <p>Witness the breathtaking Hundru Falls, one of the highest waterfalls in Jharkhand, where the Subarnarekha River drops from a height of 98 meters.</p>
+                    <a href="https://en.wikipedia.org/wiki/Hundru_Falls" class="btn" target="_blank">Learn More</a>
+                </div>
+            </div>
+
+            <div class="card animate">
+                <div class="card-img" onclick="openVideo('https://jumpshare.com/share/oyRqjD9HVe1qRgWnCA7P')">
+                    <img src="https://i.postimg.cc/G3NmYHfn/j3.jpg" alt="Wild elephant in Betla National Park with dense forest background">
+                    <div class="video-overlay">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>Betla National Park</h3>
+                    <p>Discover the rich wildlife of Betla National Park, home to tigers, elephants, and numerous species of deer amidst pristine forest landscapes.</p>
+                    <a href="https://forest.jharkhand.gov.in/wings_wildlife_protectedarea_betla.aspx" class="btn" target="_blank">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="culture" class="cultural">
+    <div class="container">
+        <div class="section-title">
+            <h2>Cultural Tapestry</h2>
+            <p>Immerse yourself in the unique tribal traditions, folk music, and indigenous art forms of Jharkhand</p>
+        </div>
+
+        <div class="card-grid">
+            <div class="card animate">
+                <div class="card-img" onclick="openVideo('https://jumpshare.com/share/g6IQF9TRMCnezKGCDfFt')">
+                    <img src="https://i.postimg.cc/dVcQHgvW/j4.png" alt="Colorful tribal dance performance during Sarhul festival with traditional costumes">
+                    <div class="video-overlay">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>Sarhul Festival</h3>
+                    <p>Experience the vibrant Sarhul festival, celebrated by tribal communities to mark the beginning of the new year and the spring season.</p>
+                    <a href="https://en.wikipedia.org/wiki/Sarhul" class="btn" target="_blank">Learn More</a>
+                </div>
+            </div>
+
+            <div class="card animate">
+                <div class="card-img" onclick="openVideo('https://jumpshare.com/share/eNdXc7pYkhlxoLxk8DEN')">
+                    <img src="https://i.postimg.cc/g0YzdRx8/j5.webp" alt="Traditional Sohrai art painting on clay wall with geometric patterns and nature motifs">
+                    <div class="video-overlay">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>Sohrai Art</h3>
+                    <p>Discover the ancient Sohrai painting tradition, a form of mural art created by indigenous women during harvest festivals.</p>
+                    <a href="https://en.wikipedia.org/wiki/Sohrai_and_Khovar_painting" class="btn" target="_blank">Learn More</a>
+                </div>
+            </div>
+
+            <div class="card animate">
+                <div class="card-img" onclick="openVideo('https://jumpshare.com/share/gilJck1Zr4OTqjBhVWUb')">
+                    <img src="https://i.postimg.cc/C12SjQms/j6.jpg" alt="Tribal musicians playing traditional instruments like mandar and bansuri">
+                    <div class="video-overlay">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>Folk Music</h3>
+                    <p>Listen to the enchanting folk music of Jharkhand, featuring traditional instruments and songs that tell stories of nature and daily life.</p>
+                    <a href="https://en.wikipedia.org/wiki/Music_of_Jharkhand" class="btn" target="_blank">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="attractions" class="attractions">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tourist Attractions</h2>
+                <p>From historical temples to adventurous treks, Jharkhand offers something for every traveler</p>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="historical">Historical</button>
+                <button class="filter-btn" data-filter="natural">Natural</button>
+                <button class="filter-btn" data-filter="adventure">Adventure</button>
+            </div>
+
+            <div class="attractions-gallery">
+                <div class="gallery-item historical">
+                    <img src="https://i.postimg.cc/Fzcz1vNL/j7.webp" alt="Ancient Rajrappa Temple with intricate architecture and spiritual atmosphere">
+                    <div class="gallery-overlay">
+                        <h3>Rajrappa Temple</h3>
+                        <p>Ancient temple dedicated to Goddess Chinnamasta</p>
+                        <a href="#" class="attraction-btn" onclick="openLocationMap('https://maps.app.goo.gl/i8i7aR2kpLm9e6uw5?g_st=aw')">
+                            <i class="fas fa-map-marker-alt"></i>
+                            View Map
+                        </a>
+                    </div>
+                </div>
+
+                <div class="gallery-item natural">
+                    <img src="https://i.postimg.cc/MK2XNnmb/j8.jpg" alt="Serene Patratu Valley with winding roads and lush green hills">
+                    <div class="gallery-overlay">
+                        <h3>Patratu Valley</h3>
+                        <p>Scenic valley known for its serpentine roads and breathtaking views</p>
+                        <a href="#" class="attraction-btn" onclick="openLocationMap('https://maps.app.goo.gl/RpTPZg8KkDjadZ7MA')">
+                            <i class="fas fa-map-marker-alt"></i>
+                            View Map
+                        </a>
+                    </div>
+                </div>
+
+                <div class="gallery-item historical">
+                    <img src="https://i.postimg.cc/c4R6SdDq/j9.webp" alt="Cluster of ancient Maluti Temples with terracotta architecture">
+                    <div class="gallery-overlay">
+                        <h3>Maluti Temples</h3>
+                        <p>Group of 72 ancient terracotta temples from the 17th century</p>
+                        <a href="#" class="attraction-btn" onclick="openLocationMap('https://maps.app.goo.gl/YStRqgWPkp6w4trt8')">
+                            <i class="fas fa-map-marker-alt"></i>
+                            View Map
+                        </a>
+                    </div>
+                </div>
+
+                <div class="gallery-item adventure">
+                    <img src="https://i.postimg.cc/VN6Nnnz1/j10.webp" alt="Adventurous trekking trail in Dalma Hills with dense forest">
+                    <div class="gallery-overlay">
+                        <h3>Dalma Hills</h3>
+                        <p>Popular trekking destination with rich wildlife and scenic trails</p>
+                        <a href="#" class="attraction-btn" onclick="openLocationMap('https://maps.app.goo.gl/y4TEKreXQ7fa12JU7')">
+                            <i class="fas fa-map-marker-alt"></i>
+                            View Map
+                        </a>
+                    </div>
+                </div>
+
+                <div class="gallery-item natural">
+                    <img src="https://i.postimg.cc/mkQZBSy3/j11.jpg" alt="Jonha Waterfall cascading down rocky cliffs surrounded by green forest">
+                    <div class="gallery-overlay">
+                        <h3>Jonha Falls</h3>
+                        <p>Beautiful waterfall also known as Gautamdhara, a popular picnic spot</p>
+                        <a href="#" class="attraction-btn" onclick="openLocationMap('https://maps.app.goo.gl/ennP1pkAFVpsphNg7')">
+                            <i class="fas fa-map-marker-alt"></i>
+                            View Map
+                        </a>
+                    </div>
+                </div>
+
+                <div class="gallery-item adventure">
+                    <img src="https://i.postimg.cc/wTpTFS9w/j12.avif" alt="Rock climbing adventure in the hills of Jharkhand">
+                    <div class="gallery-overlay">
+                        <h3>Rock Climbing</h3>
+                        <p>Experience thrilling rock climbing adventures in Jharkhand's hills</p>
+                        <a href="#" class="attraction-btn" onclick="openLocationMap('https://maps.app.goo.gl/tc2ASdsGbPzuxBXc8')">
+                            <i class="fas fa-map-marker-alt"></i>
+                            View Map
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="map" class="vision">
+        <div class="container">
+            <div class="section-title">
+                <h2>Interactive Map</h2>
+                <p>Pinpoint your next destination and plan your route</p>
+            </div>
+            <div class="vision-content">
+                <p>Explore all of Jharkhand's key attractions on a single interactive map. Click on a pin to get details, directions, and more.</p>
+                <a href="#" class="btn" onclick="openLocationMap('https://maps.app.goo.gl/bUFkCYj5V26adnNe6')">
+                    <i class="fas fa-map"></i>
+                    View Full Map
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="vision" class="vision">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Vision</h2>
+                <p>Promoting sustainable tourism and preserving cultural heritage</p>
+            </div>
+
+            <div class="vision-content">
+                <p>At Discover Jharkhand, we are committed to promoting sustainable tourism practices that benefit local communities while preserving the natural beauty and cultural heritage of this magnificent region. We believe in creating meaningful travel experiences that foster understanding and appreciation for Jharkhand's unique traditions and ecosystems.</p>
+                <p>Our mission is to empower local communities through tourism, provide authentic experiences for travelers, and ensure that the wonders of Jharkhand can be enjoyed by generations to come.</p>
+                <a href="#contact" class="btn">Get Involved</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="feedbackform" class="feedback-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Share Your Feedback</h2>
+                <p>We'd love to hear about your travel experiences in Jharkhand or get your suggestions for new places to feature!</p>
+            </div>
+            <div class="feedback-form">
+                <form id="feedbackForm" onsubmit="handleFeedbackSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="suggestions">Your Suggestions</label>
+                        <textarea id="suggestions" name="suggestions" placeholder="Share your thoughts, suggestions, or experiences..." required></textarea>
+                    </div>
+                    <button type="submit" class="feedback-btn">Submit Feedback</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3><div class="logo">
+                <div class="logo-icon">
+                    <img src="https://i.postimg.cc/13tRcf7g/logo.jpg" alt="Tourism in Jharkhand Logo" style="width: 60px; height: 60px; border-radius: 100%;">
+                </div>
+            </div></i> Discover Jharkhand</h3>
+                    <p>Your gateway to the natural beauty, cultural richness, and tourist destinations of Jharkhand. Experience the untouched wilderness and vibrant tribal heritage of this incredible state.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/16xLbKukmH/" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/DiscoverJh58793?t=TG6icJOByS29YkAwYWNQKw&s=08" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/discover_jharkhand_579?igsh=MWc4MzI3a3ZqbWRz" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@discover_jharkhand_579?si=6KPzWNCtPeD9J_yn" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3><i class="fas fa-link"></i> Quick Links</h3>
+                    <ul>
+                        <li><a href="#nature">🌿 Eco-Tourism</a></li>
+                        <li><a href="#culture">🎭 Cultural Heritage</a></li>
+                        <li><a href="#attractions">📍 Tourist Spots</a></li>
+                        <li><a href="#vision">💡 Our Vision</a></li>
+                        <li><a href="#map">🗺️ Interactive Map</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3><i class="fas fa-address-book"></i> Contact Us</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Ranchi, Jharkhand, India</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 8374075979</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>discoverjharkhand579@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>© 2025 Discover Jharkhand. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="modal-close">×</span>
+            <img id="modalImage" src="" alt="" style="width: 100%">
+        </div>
+    </div>
+    
+<script src="script.js"></script>
+</body>
+</html>
